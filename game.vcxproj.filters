@@ -10,4 +10,7 @@
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\..\..\Users\bubbl\Downloads\raygui-master\raygui-master\src\raygui.h" />
+  </ItemGroup>
 </Project>
